@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# macOS
+.DS_Store
+
+# Artifacts
+artifacts/*
+!artifacts/.gitkeep
+
+# Model/data outputs
+*.pt
+*.ts
+*.npy
+*.npz
+
+# Logs and reports
+*.log
+
+data/
+.idea/
